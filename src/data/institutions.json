@@ -442,7 +442,7 @@
     "degrees": [],
     "languages": [],
     "website": "https://ens.mr",
-    "email": null,
+    "email": "ens@ens.mr",
     "phone": null,
     "coordinates": [
       18.0999,
@@ -1641,8 +1641,8 @@
       "Master"
     ],
     "languages": [],
-    "website": null,
-    "email": null,
+    "website": "https://umlc.info/",
+    "email": "info@umlc.info",
     "phone": null,
     "coordinates": [
       18.07795,
@@ -1678,6 +1678,10 @@
       {
         "title": "OpenStreetMap – Université Cheikh Mohamed Lemine Chinguitti (way 595283114)",
         "url": "https://www.openstreetmap.org/way/595283114"
+      },
+      {
+        "title": "UMLC – official website (contact)",
+        "url": "https://umlc.info/"
       }
     ],
     "verified": "2026-10-09"
@@ -1708,7 +1712,7 @@
     ],
     "languages": [],
     "website": "https://geuacademie.com",
-    "email": null,
+    "email": "muriel.limam@geuacademie.com",
     "phone": "+222 46 50 75 38",
     "coordinates": [
       18.09341,
@@ -1745,6 +1749,10 @@
       {
         "title": "OpenStreetMap – Ge U L'academie (way 797385638)",
         "url": "https://www.openstreetmap.org/way/797385638"
+      },
+      {
+        "title": "GEU l’Académie – Contactez-nous",
+        "url": "https://geuacademie.com/contact-us"
       }
     ],
     "verified": "2026-10-09"
