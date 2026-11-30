@@ -117,5 +117,21 @@ https://esav.mr/assets/i18n/fr.json
 "moyenne" : "Moyenne",
 "genre" : "Genre",
 "formations_atelier" : "Formations et ateliers",
-"congres_conferences" : "Congrès et conférences"
+"congres_conferences" : "Congrès et conférences",
+"projets": "Projets",
+"realisations": "Réalisations",
+"videos": "Vidéos",
+"avancement": "Avancement",
+"financement": "Financement",
+"duree": "Durée",
+"nombre_site": "Nombre de sites",
+"nombre_localite": "Nombre de localités",
+"ville": "Ville",
+"zones": "Zones",
+"sponsors": "Partenaires",
+"objectifs": "Objectifs",
+"resultats_obtenus": "Résultats obtenus",
+"zone_interventions": "Zones d'intervention",
+"beneficiaires": "Bénéficiaires",
+"type_intervention": "Type d'intervention"
 }
