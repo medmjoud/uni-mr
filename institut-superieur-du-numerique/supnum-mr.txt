@@ -1,11 +1,10 @@
 https://supnum.mr
 
 Accueil - SupNum
-Suivre
-Suivre
-Rentrée 2025-2026 !
-Inscription
-Accueil
+Futurs étudiants Étudiants Enseignants Entreprises
+Contact
+FR EN
+SupNum Institut Supérieur du Numérique
 L’Institut
 Présentation
 Gouvernance
@@ -33,14 +32,6 @@ Recherche
 Publications
 Projets
 École doctorale
-Enseignants
-Développement professionnel
-Entreprises
-Stages
-Insertion des diplômés
-Entrepreneuriat
-Forum de l’emploi
-Alumni
 International
 Partenaires universitaires
 Coopération
@@ -61,60 +52,44 @@ Recherche et ODD
 Programmes phares
 Actualités
 Agenda
-Contacts
-Fr
-An
-SupNum
-Pôle d’excellence pour les métiers du numérique
-Formations professionnalisantes en développement, réseaux, multimédia & développement informatique .
-Voir les formations
-Inscrivez-vous
+S’inscrire
+Institut Supérieur du Numérique · Nouakchott
+Pôle d’excellence pour former, chercher et innover au service de la Mauritanie numérique
+De la licence au doctorat, SupNum forme les talents du numérique en UX/UI, RSS, DSI, IA, IoT, cybersécurité et science des données.
+Voir les formations Inscrivez-vous
+Rentrée universitaire Inscriptions 2026-2027
+Comment candidater
+SupNum en chiffres
+800 Étudiants
+46 % D’étudiantes, 52 % en master
+5 + 2 Licences et masters dans les métiers du numérique
+85,4 % de réussite en licence en 2025‑2026
+95 % des diplômés répondants en emploi, en stage, en création d’entreprise ou en études (enquête 2026)
+11 + 8 Enseignants-chercheurs permanents, tous docteurs, et associés internationaux
+158 Projets étudiants de licence en 2025‑2026, et une vingtaine en master
+12 Accords académiques internationaux dans 8 pays
+1 Unité de recherche habilitée (URSIA) et une école doctorale en création
 Nos spécialités
+Trouvez la formation qui vous correspond
 Créé en septembre 2021 par décret présidentiel, SupNum a pour mission de former les cadres moyens supérieurs dans les métiers du numérique : développement, réseaux, systèmes, sécurité et communication numérique.
-Master
-Cybersecurité
-Développez des compétences avancées en protection des systèmes et des données. Apprenez à anticiper, détecter et contrer les menaces numériques pour garantir la sécurité des infrastructures informatiques.
-Voir les formations
-Master
-Intelligence Artificielle
-Maîtrisez les techniques d’IA et de machine learning pour concevoir des solutions intelligentes capables d’analyser, prédire et automatiser des processus dans divers secteurs.
-Voir les formations
-Licence
-Ingénierie des Systèmes Intelligents
-Apprenez à concevoir et à gérer des systèmes automatisés et intelligents, intégrant logiciels, matériels et capteurs pour des applications innovantes et performantes.
-Voir les formations
-Licence
-Ingénierie des Données et Statistiques
-Devenez expert en collecte, traitement et analyse des données. Transformez les informations brutes en insights exploitables pour la prise de décision stratégique.
-Voir les formations
-Licence
-Développement des Systèmes Informatiques
-Acquérez les compétences pour créer, déployer et maintenir des systèmes et applications performants, fiables et adaptés aux besoins des entreprises modernes.
-Voir les formations
-Licence
-Réseaux, Systèmes et Sécurité
-Formez‑vous aux compétences clés du numérique : réseaux, cybersécurité, systèmes, développement et intelligence artificielle, et soyez immédiatement opérationnel dans un environnement technologique en constante évolution.
-Voir les formations
-Licence
-Communication Numérique et Multimédia
-Maîtrisez les outils et techniques de communication digitale, design graphique et médias interactifs pour produire des contenus engageants et efficaces.
-Voir les formations
+Toutes (7) Licences (5) Masters (2)
+Master Cybersécurité Protégez systèmes et données : anticipez, détectez et contrez les menaces numériques. Voir la formation Master Intelligence Artificielle Concevez des solutions d’IA et de machine learning qui analysent, prédisent et automatisent. Voir la formation Licence Ingénierie des Systèmes Intelligents Concevez des systèmes automatisés qui allient logiciels, matériels et capteurs. Voir la formation Licence Ingénierie des Données et Statistiques Collectez, traitez et analysez les données pour éclairer la prise de décision. Voir la formation Licence Développement des Systèmes Informatiques Créez, déployez et maintenez des applications fiables pour les entreprises. Voir la formation Licence Réseaux, Systèmes et Sécurité Réseaux, systèmes et cybersécurité : soyez opérationnel dès la sortie. Voir la formation Licence Communication Numérique et Multimédia Communication digitale, design graphique et médias interactifs pour des contenus efficaces. Voir la formation
+Notre pédagogie
+Une licence professionnalisante, inspirée du Bachelor of Engineering
 La formation proposée par SupNum repose sur un modèle de licence professionnalisante, inspiré du Bachelor of Engineering anglo-saxon. Ce parcours exigeant a été conçu pour répondre aux attentes concrètes du marché du numérique en Mauritanie et à l’international.
 Au-delà des compétences techniques (développement, réseaux, multimédia…), le programme favorise l’acquisition de compétences transversales : autonomie, sens des responsabilités, gestion de projet et travail en équipe.
-SupNum adopte une pédagogie active, centrée sur l’étudiant. Les cours magistraux représentent volontairement 26 % du volume horaire, laissant une large place aux travaux dirigés, aux travaux pratiques et aux projets concrets. Chaque étudiant est impliqué dans des réalisations collaboratives, des défis techniques et des mises en situation réelles.
-Le parcours comprend également une immersion professionnelle de 28 semaines, réparties sur les trois années de formation, afin de favoriser une insertion rapide dans la vie active.
-Formations en Master
-Formations en licence professionnelle
-Du volume horaire total dédiés aux travaux dirigés et pratiques (Enseignement active)
-Du volume horaire total dédiés aux cours magistraux
-Semaines cumulées de stage en entreprise
+Une pédagogie active, centrée sur l’étudiant
+74 % TD, TP et projets 26 % cours
+Les cours magistraux représentent volontairement 26 % du volume horaire, laissant une large place aux travaux dirigés, aux travaux pratiques et aux projets concrets. Chaque étudiant est impliqué dans des réalisations collaboratives, des défis techniques et des mises en situation réelles.
+28 semaines d’immersion professionnelle, réparties sur les trois années de formation, pour une insertion rapide dans la vie active.
 Pourquoi choisir SupNum ?
+Quatre raisons de nous rejoindre
 Une formation d’excellence
-Devenez un professionnel du numérique compétent et polyvalent
+Devenez un professionnel du numérique compétent et polyvalent.
 Programmes alignés sur les standards internationaux
 Corps enseignant qualifié et infrastructures modernes
 Centre agréé de certification PIX
-Apprentissage en mode projet, alternant théorie & pratique
+Apprentissage en mode projet, alternant théorie et pratique
 Une insertion rapide dans le monde professionnel
 Formé aujourd’hui, recruté demain.
 Stages, projets réels et simulations d’entreprise
@@ -125,76 +100,41 @@ Une ouverture à l’international
 Préparez-vous à relever les défis du numérique, ici et ailleurs.
 Participation à des programmes comme BAMA’24 ou JAM’IA
 Conférences, hackathons et échanges avec des experts étrangers
-Réseau de partenaires institutionnels : OIF, FAO, Union Africaine
+Réseau de partenaires institutionnels : OIF, FAO, Union africaine
 Veille technologique et innovation pédagogique continue
 Un engagement pour l’avenir du pays
-🇲🇷 Construisons ensemble le numérique de demain, au service de la Mauritanie.
+Construisons ensemble le numérique de demain, au service de la Mauritanie.
 Formation de cadres pour la transition numérique en Mauritanie
 Inclusion sociale et égalité d’accès à l’enseignement supérieur
 Projets à fort impact pour le développement durable
 Soutien à l’entrepreneuriat numérique
 Actualités
-Renforcement de la coopération académique et scientifique : le Directeur de SupNum en visite officielle à Sousse
-par cheikhane | 14 décembre 2026 | Non classé | 0 Commentaires
-Le Directeur de l’Institut Supérieur du Numérique (SupNum) a effectué une visite de travail à Sousse, en Tunisie, dédiée à la consolidation des liens avec ses partenaires académiques et institutionnels, notamment l’ISITCom et l’ENISo. Des échanges fructueux avec...
-Lire plus
-SupNum rejoint le Réseau Méditerranéen des Écoles d’Ingénieurs et de Management (RMEIM)
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-Le Comité d'adhésion du RMEIM a rendu un avis favorable à l'intégration de SupNum au sein du réseau, en qualité de membre associé. Une nouvelle ouverture vers l'espace euro-méditerranéen pour l'Institut, ses enseignants et ses étudiants. Un réseau d’écoles des deux...
-Lire plus
-RAISE et AI-LEAP2 : SupNum réunit ses partenaires pour bâtir la feuille de route
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-Le 1er décembre 2026, SupNum a accueilli des représentants des universités partenaires du programme européen Interreg MAC ainsi que de l'Université de Nouakchott et de l'Université de Nouadhibou. Objectif : travailler ensemble sur la feuille de route de deux projets...
-Lire plus
-NASA Space Apps Challenge : une équipe de SupNum parmi les dix projets distingués à Casablanca
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-Quatre étudiants mauritaniens de SupNum, réunis sous le nom « Rim team », ont été sélectionnés parmi les dix meilleurs projets du NASA Space Apps Challenge Casablanca 2026. Leur projet est désormais soumis à l'évaluation mondiale de la NASA. Un marathon scientifique...
-Lire plus
-Innover aujourd’hui pour nourrir demain » : les étudiants de SupNum mettent le numérique au service de l’agriculture
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-À l'occasion de la Journée mondiale de l'alimentation, les étudiants de SupNum ont présenté des drones, des robots et des applications d'intelligence artificielle conçus pour aider les agriculteurs et les éleveurs mauritaniens. Le 26 octobre 2026, SupNum a pris part à...
-Lire plus
-Grande Muraille Verte : SupNum apporte son expertise numérique à l’atelier régional de Thiès
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-Du 23 au 26 novembre 2026, SupNum, représenté par son Directeur, Dr Cheikh Dhib, a participé à Thiès, au Sénégal, à l'atelier régional consacré à l'Observatoire de la Grande Muraille Verte et aux Coalitions nationales. L'Institut y a été identifié comme un partenaire...
-Lire plus
-SupNum accueille une Chaire UNESCO sur l’intelligence artificielle et la sécurité alimentaire
-par cheikhane | 11 décembre 2026 | Non classé | 0 Commentaires
-SupNum et l'UNESCO ont signé l'accord portant création, au sein de l'Institut, d'une Chaire UNESCO consacrée à l'intelligence artificielle au service de la sécurité alimentaire. Une reconnaissance internationale pour un jeune établissement mauritanien. Qu'est-ce...
-Lire plus
-SupNum rejoint le programme canadien BCDI 2030 avec Queen’s University
-par attila | 31 octobre 2026 | actualite | 0 Commentaires
-SupNum a signé en juillet 2026 un accord de collaboration avec Queen’s University (Kingston, Canada) dans le cadre du programme Bourses canadiennes de développement international 2030 (BCDI 2030), financé par Affaires mondiales Canada et mis en œuvre par Collèges et...
-Lire plus
-L’unité de recherche URSIA officiellement habilitée
-par attila | 31 octobre 2026 | actualite | 0 Commentaires
-Par l’arrêté n° 001211/MESRS du 19 août 2026, le ministre de l’Enseignement supérieur et de la Recherche scientifique a habilité l’Unité de recherche en systèmes intelligents avancés (URSIA) de SupNum, sous le code UR058/ST27, avec effet au 5 mai 2026. Dirigée par Dr...
-Lire plus
-Un nouveau décret ouvre SupNum à la recherche et au doctorat
-par attila | 31 octobre 2026 | actualite | 0 Commentaires
-Adopté en Conseil des ministres le 22 avril 2026 et signé le 8 juillet 2026, le décret n° 2026-0108 modifie le texte fondateur de l’Institut Supérieur du Numérique (SupNum). Créé en 2021 pour former des cadres de niveau licence professionnelle, SupNum a désormais pour...
-Lire plus
-Témoignages
-Grâce à l’Institut Supérieur du Numérique, j’ai pu transformer ma passion pour l’informatique en compétences concrètes. Les projets pratiques et les ateliers m’ont permis de gagner en confiance et de me préparer au monde professionnel.
-Jane Rice
-Après mon diplôme à l’Institut Supérieur du Numérique, j’ai intégré une startup internationale. Les compétences en développement et en gestion de projet acquises ici m’ont donné une longueur d’avance.
-John Doe
-Enseigner à l’Institut Supérieur du Numérique, c’est avoir le privilège de former la nouvelle génération de talents numériques, curieux, innovants et ambitieux
-Rejoignez SupNum dès aujourd'hui et choisissez une formation d'excellence, professionnelle et reconnue.
-Par son ambition, sa formation et son engagement, SupNum affirme sa place de pôle d’excellence des métiers du numérique en Mauritanie, au service d’une jeunesse formée, qualifiée et prête à relever les défis de demain.
-Voir les formations
-Abonnez-vous à notre newsletter
-Message de succès
-Nom
-E-mail
-S'abonner
+La vie de l’Institut
+Toutes les actualités
+Actualité 16 décembre 2026 NASA Space Apps : le projet de la « Rim team » de SupNum publié dans « Voices of Global Science » Lire l’article → Actualité 16 décembre 2026 SupNum et l’UNFPA signent la première convention du programme DevLab Lire l’article → Actualité 14 décembre 2026 Renforcement de la coopération académique et scientifique : le Directeur de SupNum en visite officielle à Sousse Lire l’article → Actualité 11 décembre 2026 RAISE et AI-LEAP2 : SupNum réunit ses partenaires pour bâtir la feuille de route Lire l’article → Actualité 11 décembre 2026 NASA Space Apps Challenge : une équipe de SupNum parmi les dix projets distingués à Casablanca Lire l’article → Actualité 11 décembre 2026 « Innover aujourd’hui pour nourrir demain » : les étudiants de SupNum mettent le numérique au service de l’agriculture Lire l’article →
+Formé aujourd’hui, recruté demain.
+Construisons ensemble le numérique de demain, au service de la Mauritanie.
+Inscrivez-vous Voir les formations
+SupNum
+Institut Supérieur du Numérique
+Campus universitaire, BP 7527
+Nouakchott, Mauritanie
 Liens utiles
-Actualites
 Formations
-A propos de supnum
-Contacts
+Admission
+À propos de SupNum
+Actualités
+Agenda
+L’Institut
+Recherche
+International
+Vie étudiante
+Impact et ODD
+Enseignants
+Entreprises et insertion
+Nous contacter
 (+222) 45 24 45 44
 contact@supnum.mr
-Suivre
-Suivre
-© 2026 Institut Supérieur du Numérique (SupNum) · Mentions légales · Plan du site
+Nous trouver
+Suivez-nous
+© 2026 Institut Supérieur du Numérique (SupNum) Mentions légales Plan du site

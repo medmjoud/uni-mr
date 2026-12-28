@@ -1,11 +1,10 @@
 https://supnum.mr/a-propos-de-supnum
 
 A propos de Supnum - SupNum
-Suivre
-Suivre
-Rentrée 2025-2026 !
-Inscription
-Accueil
+Futurs étudiants Étudiants Enseignants Entreprises
+Contact
+FR EN
+SupNum Institut Supérieur du Numérique
 L’Institut
 Présentation
 Gouvernance
@@ -33,14 +32,6 @@ Recherche
 Publications
 Projets
 École doctorale
-Enseignants
-Développement professionnel
-Entreprises
-Stages
-Insertion des diplômés
-Entrepreneuriat
-Forum de l’emploi
-Alumni
 International
 Partenaires universitaires
 Coopération
@@ -61,9 +52,7 @@ Recherche et ODD
 Programmes phares
 Actualités
 Agenda
-Contacts
-Fr
-An
+S’inscrire
 Supnum
 Inscrivez-vous
 L’Institut Supérieur du Numérique (SupNum) est un établissement public mauritanien d’enseignement supérieur, créé en 2021 et placé sous la tutelle du Ministère de l’Enseignement Supérieur et de la Recherche Scientifique.
@@ -81,21 +70,26 @@ heures de cours sur 3 ans
 heures de cours magistraux sur 3ans
 heures de TD sur 3 ans
 heures de TP sur 3 ans
-Rejoignez SupNum dès aujourd'hui et choisissez une formation d'excellence, professionnelle et reconnue.
-Par son ambition, sa formation et son engagement, SupNum affirme sa place de pôle d’excellence des métiers du numérique en Mauritanie, au service d’une jeunesse formée, qualifiée et prête à relever les défis de demain.
-Voir les formations
-Abonnez-vous à notre newsletter
-Message de succès
-Nom
-E-mail
-S'abonner
+SupNum
+Institut Supérieur du Numérique
+Campus universitaire, BP 7527
+Nouakchott, Mauritanie
 Liens utiles
-Actualites
 Formations
-A propos de supnum
-Contacts
+Admission
+À propos de SupNum
+Actualités
+Agenda
+L’Institut
+Recherche
+International
+Vie étudiante
+Impact et ODD
+Enseignants
+Entreprises et insertion
+Nous contacter
 (+222) 45 24 45 44
 contact@supnum.mr
-Suivre
-Suivre
-© 2026 Institut Supérieur du Numérique (SupNum) · Mentions légales · Plan du site
+Nous trouver
+Suivez-nous
+© 2026 Institut Supérieur du Numérique (SupNum) Mentions légales Plan du site
